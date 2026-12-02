@@ -1,6 +1,6 @@
 # F-STOP
 
-My port of F-STOP, Valve's shelved Portal 2 prototype. Since 1.2 it runs on the CS:GO engine (the March 2019 partner source) on Windows, Linux and Android, with full touch controls and native controller support, and it plays from start to finish without the portal gun.
+My port of F-STOP, Valve's shelved Portal 2 prototype. Since 1.2 it runs on the CS:GO engine (the March 2019 partner source) on Windows, Linux and Android, with full touch controls and native controller support, and it plays from start to finish.
 
 ## Credits
 - **freon1996 (Discord):** Social Preview art
